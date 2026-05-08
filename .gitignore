@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Eclipse build output
+bin/
+.settings/
+.project
+.classpath
+
+# IDE
+.idea/
+*.iml
+
+# Misc
+*.log

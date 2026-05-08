@@ -1,0 +1,19 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<?eclipse version="3.4"?>
+<plugin>
+  <extension point="org.eclipse.ui.popupMenus">
+    <objectContribution
+          id="aiutreviewplugin.contribution"
+          objectClass="org.eclipse.core.resources.IFile"
+          nameFilter="*.java"
+          adaptable="true">
+      <action
+            label="Run AI UT Review"
+            class="aiutreviewplugin.popup.ScanAction"
+            menubarPath="additions"
+            enablesFor="1"
+            id="aiutreviewplugin.scanAction"/>
+    </objectContribution>
+  </extension>
+</plugin>
